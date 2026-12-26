@@ -1,59 +1,67 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-labelledby="title desc">
 <title id="title">3D AI Neural Network</title>
-<desc id="desc">Animated neural network with a central AI core, interconnected neurons, orbital rings and flowing data particles.</desc>
+<desc id="desc">A futuristic three-dimensional neural network with a glowing AI core, layered neuron connections, orbital rings, and flowing data particles.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".52" stop-color="#0B1730"/><stop offset="1" stop-color="#10102A"/></linearGradient>
-  <linearGradient id="wire"><stop stop-color="#2563EB" stop-opacity=".12"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".25"/></linearGradient>
+  <linearGradient id="wire" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563EB" stop-opacity=".12"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".9"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".25"/></linearGradient>
   <radialGradient id="core"><stop stop-color="#FFFFFF"/><stop offset=".16" stop-color="#A5F3FC"/><stop offset=".48" stop-color="#22D3EE"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
   <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="13"/></filter>
   <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#67E8F9" opacity=".16"/></pattern>
 </defs>
-<rect width="1200" height="430" rx="18" fill="url(#bg)"/>
-<rect width="1200" height="430" rx="18" fill="url(#dots)"/>
+<rect width="1200" height="490" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="490" rx="18" fill="url(#dots)"/>
+<!-- subtle perspective floor -->
+<path d="M80 345 Q600 250 1120 345 L1200 430 H0Z" fill="#0EA5E9" opacity=".035"/>
 <g fill="none" stroke="#38BDF8" opacity=".12"><ellipse cx="600" cy="205" rx="455" ry="145"/><ellipse cx="600" cy="205" rx="365" ry="112"/><ellipse cx="600" cy="205" rx="275" ry="82"/></g>
-<g fill="none" stroke="url(#wire)" stroke-width="1.5" opacity=".55">
-<path d="M115 115 260 75 390 135 510 82 600 190 705 75 825 135 955 70 1090 120"/>
-<path d="M115 300 260 345 390 270 510 330 600 190 705 325 825 270 955 345 1090 300"/>
-<path d="M115 115 115 300 M260 75 260 345 M390 135 390 270 M510 82 510 330 M705 75 705 325 M825 135 825 270 M955 70 955 345 M1090 120 1090 300"/>
-<path d="M260 75 390 270 600 190 825 270 955 70 M260 345 510 82 705 325 955 345"/>
+<!-- Neural network links: rear layer -->
+<g fill="none" stroke="url(#wire)" stroke-width="1.5" opacity=".48">
+ <path d="M115 115 260 75 390 135 510 82 600 190 705 75 825 135 955 70 1090 120"/>
+ <path d="M115 300 260 345 390 270 510 330 600 190 705 325 825 270 955 345 1090 300"/>
+ <path d="M115 115 115 300 M260 75 260 345 M390 135 390 270 M510 82 510 330 M705 75 705 325 M825 135 825 270 M955 70 955 345 M1090 120 1090 300"/>
+ <path d="M260 75 390 270 600 190 825 270 955 70 M260 345 510 82 705 325 955 345"/>
 </g>
+<!-- Front network connections -->
 <g fill="none" stroke="url(#wire)" stroke-width="2" opacity=".8">
-<path d="M115 205 260 75 390 205 510 82 600 190 705 75 825 205 955 70 1090 205"/>
-<path d="M115 205 260 345 390 205 510 330 600 190 705 325 825 205 955 345 1090 205"/>
-<path d="M390 135 600 190 825 135 M390 270 600 190 825 270"/>
+ <path d="M115 205 260 75 390 205 510 82 600 190 705 75 825 205 955 70 1090 205"/>
+ <path d="M115 205 260 345 390 205 510 330 600 190 705 325 825 205 955 345 1090 205"/>
+ <path d="M390 135 600 190 825 135 M390 270 600 190 825 270"/>
 </g>
+<!-- moving packets -->
 <g fill="#CFFAFE" filter="url(#glow)">
-<circle r="4"><animateMotion dur="4.2s" repeatCount="indefinite" path="M115 115 260 75 390 135 510 82 600 190"/></circle>
-<circle r="3.5"><animateMotion dur="5.1s" repeatCount="indefinite" path="M115 300 260 345 390 270 510 330 600 190"/></circle>
-<circle r="4"><animateMotion dur="4.7s" repeatCount="indefinite" path="M1090 120 955 70 825 135 705 75 600 190"/></circle>
-<circle r="3.5"><animateMotion dur="5.4s" repeatCount="indefinite" path="M1090 300 955 345 825 270 705 325 600 190"/></circle>
-<circle r="3"><animateMotion dur="3.8s" repeatCount="indefinite" path="M260 75 390 205 600 190 825 205 955 70"/></circle>
-<circle r="3"><animateMotion dur="4.8s" repeatCount="indefinite" path="M260 345 390 205 600 190 825 205 955 345"/></circle>
+ <circle r="4"><animateMotion dur="4.2s" repeatCount="indefinite" path="M115 115 260 75 390 135 510 82 600 190"/></circle>
+ <circle r="3.5"><animateMotion dur="5.1s" repeatCount="indefinite" path="M115 300 260 345 390 270 510 330 600 190"/></circle>
+ <circle r="4"><animateMotion dur="4.7s" repeatCount="indefinite" path="M1090 120 955 70 825 135 705 75 600 190"/></circle>
+ <circle r="3.5"><animateMotion dur="5.4s" repeatCount="indefinite" path="M1090 300 955 345 825 270 705 325 600 190"/></circle>
+ <circle r="3"><animateMotion dur="3.8s" repeatCount="indefinite" path="M260 75 390 205 600 190 825 205 955 70"/></circle>
+ <circle r="3"><animateMotion dur="4.8s" repeatCount="indefinite" path="M260 345 390 205 600 190 825 205 955 345"/></circle>
 </g>
+<!-- neuron nodes -->
 <g fill="#22D3EE" stroke="#CFFAFE" stroke-width="1.2" filter="url(#glow)">
-<circle cx="115" cy="115" r="5"/><circle cx="115" cy="300" r="5"/><circle cx="260" cy="75" r="6"/><circle cx="260" cy="345" r="6"/>
-<circle cx="390" cy="135" r="6"/><circle cx="390" cy="270" r="6"/><circle cx="510" cy="82" r="5"/><circle cx="510" cy="330" r="5"/>
-<circle cx="705" cy="75" r="5"/><circle cx="705" cy="325" r="5"/><circle cx="825" cy="135" r="6"/><circle cx="825" cy="270" r="6"/>
-<circle cx="955" cy="70" r="6"/><circle cx="955" cy="345" r="6"/><circle cx="1090" cy="120" r="5"/><circle cx="1090" cy="300" r="5"/>
+ <circle cx="115" cy="115" r="5"/><circle cx="115" cy="300" r="5"/><circle cx="260" cy="75" r="6"/><circle cx="260" cy="345" r="6"/>
+ <circle cx="390" cy="135" r="6"/><circle cx="390" cy="270" r="6"/><circle cx="510" cy="82" r="5"/><circle cx="510" cy="330" r="5"/>
+ <circle cx="705" cy="75" r="5"/><circle cx="705" cy="325" r="5"/><circle cx="825" cy="135" r="6"/><circle cx="825" cy="270" r="6"/>
+ <circle cx="955" cy="70" r="6"/><circle cx="955" cy="345" r="6"/><circle cx="1090" cy="120" r="5"/><circle cx="1090" cy="300" r="5"/>
 </g>
+<!-- central 3D AI core -->
 <circle cx="600" cy="190" r="105" fill="#22D3EE" opacity=".12" filter="url(#soft)"><animate attributeName="r" values="90;112;90" dur="4s" repeatCount="indefinite"/></circle>
 <g transform="translate(600 190)" fill="none" stroke="#67E8F9" filter="url(#glow)">
-<ellipse rx="88" ry="34" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="18s" repeatCount="indefinite"/></ellipse>
-<ellipse rx="88" ry="34" stroke-width="1.5" opacity=".7"><animateTransform attributeName="transform" type="rotate" from="52" to="412" dur="22s" repeatCount="indefinite"/></ellipse>
-<circle r="65" stroke-width="1.5" stroke-dasharray="5 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/></circle>
+ <ellipse rx="88" ry="34" stroke-width="2" transform="rotate(-28)"><animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="18s" repeatCount="indefinite"/></ellipse>
+ <ellipse rx="88" ry="34" stroke-width="1.5" opacity=".7" transform="rotate(52)"><animateTransform attributeName="transform" type="rotate" from="52" to="-308" dur="22s" repeatCount="indefinite"/></ellipse>
+ <circle r="65" stroke-width="1.5" stroke-dasharray="5 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/></circle>
 </g>
 <circle cx="600" cy="190" r="48" fill="url(#core)" filter="url(#glow)"/>
 <circle cx="600" cy="190" r="31" fill="#071629" stroke="#67E8F9" stroke-width="2.5" filter="url(#glow)"/>
-<text x="600" y="198" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" letter-spacing="2" fill="#E0FBFF">AI</text>
-<g fill="#A78BFA" filter="url(#glow)">
-<circle cx="600" cy="91" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="510" cy="190" r="3"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
-<circle cx="690" cy="190" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.3s" repeatCount="indefinite"/></circle>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+ <text x="600" y="198" font-size="23" fill="#E0FBFF" letter-spacing="2">AI</text>
 </g>
+<!-- orbital sparks -->
+<g fill="#A78BFA" filter="url(#glow)"><circle cx="600" cy="91" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="510" cy="190" r="3"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="690" cy="190" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.3s" repeatCount="indefinite"/></circle></g>
+<!-- labels -->
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-<text x="600" y="28" fill="#67E8F9" font-size="12" letter-spacing="5">ARTIFICIAL INTELLIGENCE • MACHINE LEARNING</text>
-<text x="600" y="395" fill="#E2E8F0" font-size="13" letter-spacing="3">NEURONS · CONNECTIONS · DATA FLOW · INTELLIGENCE</text>
+ <text x="600" y="28" fill="#67E8F9" font-size="12" letter-spacing="5">ARTIFICIAL INTELLIGENCE • MACHINE LEARNING</text>
+ <text x="600" y="395" fill="#E2E8F0" font-size="13" letter-spacing="3">NEURONS  ·  CONNECTIONS  ·  DATA FLOW  ·  INTELLIGENCE</text>
+ <text x="600" y="445" fill="#F8FAFC" font-size="34" font-weight="700" letter-spacing="4">NILAY DHRUV</text>
+ <text x="600" y="472" fill="#67E8F9" font-size="16" letter-spacing="2">ASPIRING AI ENGINEER  ·  PYTHON DEVELOPER  ·  AI/ML ENTHUSIAST</text>
 </g>
 </svg>
