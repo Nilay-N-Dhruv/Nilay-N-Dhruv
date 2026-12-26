@@ -7,10 +7,10 @@
 
 <div align="center">
   <img
-    src="./assets/network-header.svg"
-    width="100%"
-    alt="Nilay Dhruv — Animated AI Neural Network Header"
-  />
+  src="./assets/ai-neural-network.svg"
+  width="100%"
+  alt="Animated 3D AI Neural Network"
+/>
 </div>
 
 <div align="center">
